@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prevent default</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Inscripció al taller</h1>
+    <form id="formulari" novalidate>
+      <p>
+        <label for="nom">Nom</label><br>
+        <input id="nom" name="nom" autocomplete="name">
+      </p>
+      <p>
+        <label for="correu">Correu electrònic</label><br>
+        <input id="correu" name="correu" type="email" autocomplete="email">
+      </p>
+      <button>Enviar inscripció</button>
+    </form>
+    <p id="missatge"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
