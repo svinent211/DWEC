@@ -1,0 +1,66 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #172033;
+  background: #f4f6fb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+main, section {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 24px rgb(23 32 51 / 8%);
+}
+
+button, input, select {
+  font: inherit;
+  padding: .55rem .8rem;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  background: #3157c8;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: .55;
+}
+
+.fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  align-items: center;
+}
+
+.registre {
+  min-height: 6rem;
+  padding: 1rem;
+  border-radius: 8px;
+  color: #e9eefb;
+  background: #172033;
+  white-space: pre-wrap;
+}
+
+.error { color: #b42318; }
+.correcte { color: #067647; }
+.graella {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.producte { padding: 1rem; border: 1px solid #ccd3e0; border-radius: 10px; }
+.producte-favorit { border-color: #ca8504; background: #fff8e6; }
+.eliminar { background: #b42318; }
