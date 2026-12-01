@@ -1,0 +1,90 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #172033;
+  background: #edf1f7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  color: #172033;
+  background: #edf1f7;
+}
+
+body.tema-fosc {
+  color: #f5f7fb;
+  background: #101828;
+}
+
+.contenidor {
+  width: min(820px, 100%);
+  margin: 0 auto;
+  padding: 2rem;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 12px 35px rgb(23 32 51 / 10%);
+}
+
+body.tema-fosc .contenidor {
+  background: #1d2939;
+}
+
+.capcalera,
+.controls,
+.fila,
+.tasca {
+  display: flex;
+  gap: .8rem;
+  align-items: center;
+}
+
+.capcalera,
+.controls {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.formulari { margin: 1.5rem 0; }
+.fila { margin-top: .4rem; }
+
+input, select, button { font: inherit; }
+
+input, select {
+  padding: .65rem .75rem;
+  border: 1px solid #aeb8c8;
+  border-radius: 8px;
+}
+
+input { flex: 1; }
+
+button {
+  padding: .65rem .9rem;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  background: #3157c8;
+  cursor: pointer;
+}
+
+.secundari { background: #475467; }
+.perill { background: #b42318; }
+
+.tasques {
+  padding: 0;
+  list-style: none;
+}
+
+.tasca {
+  padding: .85rem 0;
+  border-bottom: 1px solid #d0d5dd;
+}
+
+.tasca span { flex: 1; }
+.tasca-completada span { text-decoration: line-through; opacity: .65; }
+
+@media (max-width: 620px) {
+  .fila { align-items: stretch; flex-direction: column; }
+  .controls { align-items: stretch; flex-direction: column; }
+}

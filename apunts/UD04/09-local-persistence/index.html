@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de tasques persistent</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenidor">
+    <header class="capcalera">
+      <div>
+        <h1>Gestor de tasques</h1>
+        <p>Les tasques es conserven encara que tanquis el navegador.</p>
+      </div>
+
+      <label>
+        Tema
+        <select id="tema">
+          <option value="clar">Clar</option>
+          <option value="fosc">Fosc</option>
+        </select>
+      </label>
+    </header>
+
+    <form id="formulariTasca" class="formulari">
+      <label for="textTasca">Nova tasca</label>
+      <div class="fila">
+        <input id="textTasca" maxlength="80" required>
+        <button>Afegir</button>
+      </div>
+    </form>
+
+    <section class="controls">
+      <label>
+        Mostra
+        <select id="filtre">
+          <option value="totes">Totes</option>
+          <option value="pendents">Pendents</option>
+          <option value="completades">Completades</option>
+        </select>
+      </label>
+      <button id="eliminarCompletades" type="button" class="secundari">
+        Eliminar completades
+      </button>
+      <button id="esborrarTot" type="button" class="perill">
+        Esborrar-ho tot
+      </button>
+    </section>
+
+    <p id="resum"></p>
+    <ul id="llistaTasques" class="tasques"></ul>
+    <p id="senseResultats" hidden>No hi ha tasques per mostrar.</p>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
